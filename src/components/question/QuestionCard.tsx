@@ -1,8 +1,11 @@
+"use client";
+
 import Link from "next/link";
 import type { Question } from "@/types";
 import { Badge } from "@/components/ui/Badge";
 import { ROUTES, DIFFICULTY_LABELS } from "@/lib/constants";
 import { formatDate, truncate } from "@/lib/utils/helpers";
+import { useCamouflage } from "@/lib/context/CamouflageContext";
 
 interface QuestionCardProps {
   question: Question;
@@ -22,8 +25,26 @@ const syncVariant = {
 };
 
 export function QuestionCard({ question, showMataKuliah = true }: QuestionCardProps) {
+  const { isCamouflage } = useCamouflage();
   const slug = question.mata_kuliah?.slug ?? "";
   const href = slug ? ROUTES.soalDetail(slug, question.id) : "#";
+
+  if (isCamouflage) {
+    return (
+      <Link
+        href={href}
+        className="block bg-[#FCFCFC] border border-[#AAAAAA] p-4 text-black font-sans text-xs hover:bg-[#F0F0F0] transition-colors rounded-none"
+      >
+        <div className="font-semibold text-slate-500 mb-1 font-mono flex items-center justify-between text-[10px]">
+          <span>{question.mata_kuliah?.nama || "UTS"}</span>
+          <span>{question.difficulty || "medium"}</span>
+        </div>
+        <p className="leading-relaxed text-[#222222] font-medium font-sans">
+          {truncate(question.question, 150)}
+        </p>
+      </Link>
+    );
+  }
 
   return (
     <Link
@@ -79,3 +100,4 @@ export function QuestionCard({ question, showMataKuliah = true }: QuestionCardPr
     </Link>
   );
 }
+

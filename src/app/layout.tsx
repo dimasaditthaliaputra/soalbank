@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import "./globals.css";
 import { ToastProvider } from "@/components/ui/Toast";
+import { CamouflageProvider } from "@/lib/context/CamouflageContext";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -34,8 +35,11 @@ export default function RootLayout({
   return (
     <html lang="id" className={inter.variable}>
       <body className="min-h-screen bg-slate-50 flex flex-col antialiased">
-        <ToastProvider>{children}</ToastProvider>
+        <CamouflageProvider>
+          <ToastProvider>{children}</ToastProvider>
+        </CamouflageProvider>
       </body>
     </html>
   );
 }
+
