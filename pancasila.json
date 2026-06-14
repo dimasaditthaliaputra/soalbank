@@ -1,0 +1,670 @@
+{
+  "mata_kuliah": [
+    {
+      "nama": "Pancasila",
+      "deskripsi": "Mata kuliah Pancasila",
+      "questions": [
+        {
+          "question": "Fungsi Pancasila sebagai filsafat dalam kehidupan bernegara, adalah sebagai berikut, kecuali ...",
+          "options": [],
+          "answer": "Memberikan kekuatan bagi kokohnya suatu kekuasaan dalam pemerintahan",
+          "explanation": "Kunci jawaban berdasarkan dokumen UTS/Tugas/Kuis Pancasila.",
+          "tags": [
+            "pancasila"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Pancasila merupakan sistem filsafat karena memenuhi ciri berpikir kefilsafatan, kecuali ...",
+          "options": [],
+          "answer": "Bersifat absolut",
+          "explanation": "Kunci jawaban berdasarkan dokumen UTS/Tugas/Kuis Pancasila.",
+          "tags": [
+            "pancasila"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Filsafat adalah suatu proses kritik atau pemikiran terhadap kepercayaan dan sikap yang sangat dijunjung tinggi, merupakan arti ...",
+          "options": [],
+          "answer": "Formal",
+          "explanation": "Kunci jawaban berdasarkan dokumen UTS/Tugas/Kuis Pancasila.",
+          "tags": [
+            "pancasila"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Aliran yang meyakini bahwa kebebasan individual pemilik modal untuk mengembangkan usahanya dalam rangka meraih keuntungan sebesar-besarnya merupakan upaya untuk menyejahterakan masyarakatmerupakan pengertian dari ...",
+          "options": [],
+          "answer": "Kapitalisme",
+          "explanation": "Kunci jawaban berdasarkan dokumen UTS/Tugas/Kuis Pancasila.",
+          "tags": [
+            "pancasila"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Dalam landasan aksiologis pancasila, sila yang mengandung nilai demokrasi, mufakat, dan berjiwa besar adalah sila ...",
+          "options": [],
+          "answer": "Keempat",
+          "explanation": "Kunci jawaban berdasarkan dokumen UTS/Tugas/Kuis Pancasila.",
+          "tags": [
+            "pancasila"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Cabang filosofi yang berhubungan dengan penelitian tentang nilai-nilai adalah pengertian menurut ...",
+          "options": [],
+          "answer": "Littlejohn and Foss",
+          "explanation": "Kunci jawaban berdasarkan dokumen UTS/Tugas/Kuis Pancasila.",
+          "tags": [
+            "pancasila"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Pancasila sebagai sistem filsafat terletak pada hakikat sila keadilan yang terwujud dalam keadilan ...",
+          "options": [],
+          "answer": "Distributif",
+          "explanation": "Kunci jawaban berdasarkan dokumen UTS/Tugas/Kuis Pancasila.",
+          "tags": [
+            "pancasila"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Sebagai sistem Filsafat Pancasila terjabar nantinya dalam berbagai pedoman seperti ini, kecuali ...",
+          "options": [],
+          "answer": "Pedoman bagi penguasa untuk mempertahankan kekuasaannya",
+          "explanation": "Kunci jawaban berdasarkan dokumen UTS/Tugas/Kuis Pancasila.",
+          "tags": [
+            "pancasila"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Salah satu objek filsafat yaitu ...",
+          "options": [],
+          "answer": "Aksiologi",
+          "explanation": "Kunci jawaban berdasarkan dokumen UTS/Tugas/Kuis Pancasila.",
+          "tags": [
+            "pancasila"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Pancasila merupakan sistem filsafat mencakup teori terjadinya pengetahuan dan logika sebagai bidang...",
+          "options": [],
+          "answer": "Aksiologi",
+          "explanation": "Kunci jawaban berdasarkan dokumen UTS/Tugas/Kuis Pancasila.",
+          "tags": [
+            "pancasila"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Suatu negara menjajah negara lain dan negara yang dijajah tidak berkembang disebut …",
+          "options": [],
+          "answer": "Imperialisme",
+          "explanation": "Kunci jawaban berdasarkan dokumen UTS/Tugas/Kuis Pancasila.",
+          "tags": [
+            "pancasila"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Dibawah ini makna yang terkandung dalam alenia pertama pembukaan UUD 1945, kecuali …",
+          "options": [],
+          "answer": "Sistem Pemerintahan",
+          "explanation": "Kunci jawaban berdasarkan dokumen UTS/Tugas/Kuis Pancasila.",
+          "tags": [
+            "pancasila"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Berikut cita-cita Bangsa Indonesia dalam pembukaan UUD 1945 …",
+          "options": [],
+          "answer": "Bersatu, berdaulat, adil dan makmur",
+          "explanation": "Kunci jawaban berdasarkan dokumen UTS/Tugas/Kuis Pancasila.",
+          "tags": [
+            "pancasila"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Dibawah ini merupakanTujuan Negara Indonesia yang tercantum dalam pembukaan UUD 1945, kecuali …",
+          "options": [],
+          "answer": "Menciptakan rakyat yang bersatu, berdaulat, adil dan makmur",
+          "explanation": "Kunci jawaban berdasarkan dokumen UTS/Tugas/Kuis Pancasila.",
+          "tags": [
+            "pancasila"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Seluruh peraturan perundang-undangan di Indonesia harus bersumber pada Pembukaan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 yang didalamnya terkandung asas kerohanian negara yaitu ....",
+          "options": [],
+          "answer": "Pancasila",
+          "explanation": "Kunci jawaban berdasarkan dokumen UTS/Tugas/Kuis Pancasila.",
+          "tags": [
+            "pancasila"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Pembukaan UUD 1945 menunjukkan bahwa negara indonesia adalah negara demokrasi, yang berbunyi",
+          "options": [],
+          "answer": "Negara Republik Indonesia yang berkedaulatan rakyat",
+          "explanation": "Kunci jawaban berdasarkan dokumen UTS/Tugas/Kuis Pancasila.",
+          "tags": [
+            "pancasila"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Pada dasarnya suatu organisasi yang berusaha memengaruhi kebijaksanaan pemerintah, pada waktu yang sama, dan berkehendak memperoleh jabatan publik adalah .....",
+          "options": [],
+          "answer": "Kelompok Kepentingan",
+          "explanation": "Kunci jawaban berdasarkan dokumen UTS/Tugas/Kuis Pancasila.",
+          "tags": [
+            "pancasila"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Suatu aktivitas seseorang atau sekelompok orang untuk secara aktif dalam kehidupan politik dinamakan …",
+          "options": [],
+          "answer": "Partisipasi politik",
+          "explanation": "Kunci jawaban berdasarkan dokumen UTS/Tugas/Kuis Pancasila.",
+          "tags": [
+            "pancasila"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Suatu penyelenggaraan manajemen pembangunan yang solid dan bertanggung jawab yang sejalan dengan prinsip demokrasi dan pasar yang efisien, penghindaran salah alokasi dana investasi, dan pencegahan korupsi baik secara politik maupun administratif, menjalankan disiplin anggaran serta penciptaan legal and political framework bagi tumbuhnya aktivitas usaha, disebut dengan.....",
+          "options": [],
+          "answer": "Pemerintahan yang baik",
+          "explanation": "Kunci jawaban berdasarkan dokumen UTS/Tugas/Kuis Pancasila.",
+          "tags": [
+            "pancasila"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "berikut ini adalah salah satu sikap yang mencerminkan peduli terhadap Lembaga di sekolah sebagai cerminan Lembaga negara, yakni….",
+          "options": [],
+          "answer": "Menghormati kebijakan wakil kepala sekolah bagian kekalianan yang menerapkan",
+          "explanation": "Kunci jawaban berdasarkan dokumen UTS/Tugas/Kuis Pancasila.",
+          "tags": [
+            "pancasila"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Keberhasilan suatu bangsa sangat ditentukan oleh kemampuan untuk menerapkankedisiplinan yaitu ...",
+          "options": [],
+          "answer": "pandai menggunakan waktu dan kesempatan yang ada dengan baik",
+          "explanation": "Kunci jawaban berdasarkan dokumen UTS/Tugas/Kuis Pancasila.",
+          "tags": [
+            "pancasila"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Menurut UUD NRI Tahun 1945, yang berwenang mengusulkan pemberhentian presiden jika terjadi pelanggaran terhadap konstitusi adalah ....",
+          "options": [],
+          "answer": "Dewan Perwakilan Rakyat",
+          "explanation": "Kunci jawaban berdasarkan dokumen UTS/Tugas/Kuis Pancasila.",
+          "tags": [
+            "pancasila"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Menurut UUD 1945 dalam hal pemberian Amnesti oleh kepala Negara, presiden meminta pertimbangan dari …",
+          "options": [],
+          "answer": "Dewan Perwakilan Rakyat",
+          "explanation": "Kunci jawaban berdasarkan dokumen UTS/Tugas/Kuis Pancasila.",
+          "tags": [
+            "pancasila"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Bank Indonesia mempunyai satu tujuan, yaitu mencapai dan memelihara kestabilannilai rupiah Kestabilan nilai rupiah ini mengandung dua aspek, yaitu kestabilan nilai mata uang terhadapbarang dan jasa serta kestabilan terhadap mata uang negara lain.Untuk mencapai tujuannya, Bank Indonesia mempunyai tugas sebagai berikut, kecuali…",
+          "options": [],
+          "answer": "lembaga negara yang independen",
+          "explanation": "Kunci jawaban berdasarkan dokumen UTS/Tugas/Kuis Pancasila.",
+          "tags": [
+            "pancasila"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Berikut sikap yang tidak mencerminkan peduli terhadap Lembaga sekolah sebagaicerminan Lembaga negara, yakni….",
+          "options": [],
+          "answer": "Membuat Latihan kepemimpinan untuk organisasi sebagai kegiatan rutin sehinggatidak perlu izin pada pimpinan sekolah",
+          "explanation": "Kunci jawaban berdasarkan dokumen UTS/Tugas/Kuis Pancasila.",
+          "tags": [
+            "pancasila"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Trias politika adalah teori pengembangan kekuasaan menurut....",
+          "options": [],
+          "answer": "Montesquie",
+          "explanation": "Kunci jawaban berdasarkan dokumen UTS/Tugas/Kuis Pancasila.",
+          "tags": [
+            "pancasila"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Pancasila memberikan keyakinan kepada rakyat dan bangsa Indoensia bahwa kebahagiaan hidup akan tercapai apabila....",
+          "options": [],
+          "answer": "didasarkan atas keselarasan dan keseimbangan",
+          "explanation": "Kunci jawaban berdasarkan dokumen UTS/Tugas/Kuis Pancasila.",
+          "tags": [
+            "pancasila"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Sebagai filter dalam kehidupan berbangsa dan bernegera, untuk menangkal arus negatif globalisasi adalah....",
+          "options": [],
+          "answer": "Nilai-nilai Pancasila",
+          "explanation": "Kunci jawaban berdasarkan dokumen UTS/Tugas/Kuis Pancasila.",
+          "tags": [
+            "pancasila"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Berikut ini merupakan kriteria kebudayaan asing yang diharapkan masuk dan berkembang di Indonesia adalah kebudayaan asing yang....",
+          "options": [],
+          "answer": "menjunjung tinggi budi pekerti dan adab manusia",
+          "explanation": "Kunci jawaban berdasarkan dokumen UTS/Tugas/Kuis Pancasila.",
+          "tags": [
+            "pancasila"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Bangsa Indonesia telah memiliki Pancasila sebagai pandangan hidupnya, hal ini berarti bahwa bangsa Indonesia....",
+          "options": [],
+          "answer": "mempunyai pegangan dan pedoman dalam memecahkan masalah bangsa",
+          "explanation": "Kunci jawaban berdasarkan dokumen UTS/Tugas/Kuis Pancasila.",
+          "tags": [
+            "pancasila"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Fungsi Pancasila dalam hubungannya dengan pengaruh budaya asing dan kemajuan IPTEK adalah sebagai ....",
+          "options": [],
+          "answer": "Penyaring/filter",
+          "explanation": "Kunci jawaban berdasarkan dokumen UTS/Tugas/Kuis Pancasila.",
+          "tags": [
+            "pancasila"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Salah satu kunci pokok sistem pemerintahan menurut UUD 1945 adalah ....",
+          "options": [],
+          "answer": "Negara Indonesia berdasarkan atas hukum",
+          "explanation": "Kunci jawaban berdasarkan dokumen UTS/Tugas/Kuis Pancasila.",
+          "tags": [
+            "pancasila"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Keuntungan bagi bangsa Indonesia di era globalisasi adalah ....",
+          "options": [],
+          "answer": "Memicu pengusaha nasional bersaing dengan produk dari luar",
+          "explanation": "Kunci jawaban berdasarkan dokumen UTS/Tugas/Kuis Pancasila.",
+          "tags": [
+            "pancasila"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Pancasila menjadi norma dasar negara, maksudnya ....",
+          "options": [],
+          "answer": "aturan pokok untuk mengatur kehidupan bagi setiap warga negara Indonesia dan lembaga-lembaga negara",
+          "explanation": "Kunci jawaban berdasarkan dokumen UTS/Tugas/Kuis Pancasila.",
+          "tags": [
+            "pancasila"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Konsep pemisahan trias politika atau pemisahan kekuasaan adalah ....",
+          "options": [],
+          "answer": "presiden dan parlemen bekerja sama di dalam membuat UU",
+          "explanation": "Kunci jawaban berdasarkan dokumen UTS/Tugas/Kuis Pancasila.",
+          "tags": [
+            "pancasila"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Dalam pembukaan UUD 1945 tidak termuat istilah Pancasila. Namun yangdimaksud dasar negara RI adalah Pancasila, hal ini didasarkan pada",
+          "options": [],
+          "answer": "Interprestasi historis",
+          "explanation": "Kunci jawaban berdasarkan dokumen UTS/Tugas/Kuis Pancasila.",
+          "tags": [
+            "pancasila"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Tujuan perkuliahan pend. Pancasila ialah agar mahasiswa/i dapat atau mampu....",
+          "options": [],
+          "answer": "Memahami, menganalisa dan menjawab masalah-masalah yang dihadapioleh masyarakat bangsanya secara seimbang dan konsisten dengan cita-citayang digariskan oleh UUD 1945",
+          "explanation": "Kunci jawaban berdasarkan dokumen UTS/Tugas/Kuis Pancasila.",
+          "tags": [
+            "pancasila"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Makna Alinea keempat Pembukaan UUD 1945 adalah sebagai berikut, kecuali...",
+          "options": [],
+          "answer": "Negara menentang penindasan",
+          "explanation": "Kunci jawaban berdasarkan dokumen UTS/Tugas/Kuis Pancasila.",
+          "tags": [
+            "pancasila"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Berhasilnya pembangunan nasional bergantung pada ....",
+          "options": [],
+          "answer": "Partisipasi rakyat",
+          "explanation": "Kunci jawaban berdasarkan dokumen UTS/Tugas/Kuis Pancasila.",
+          "tags": [
+            "pancasila"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Nilai-nilai Pancasila sudah terwujud dalam kehidupan bermasyarakat sebelumPancasila sebagai dasar negara dirumuskan dalam satu silsilah merupakan nilaiPancasila sebagai",
+          "options": [],
+          "answer": "Pandangan hidup bangsa",
+          "explanation": "Kunci jawaban berdasarkan dokumen UTS/Tugas/Kuis Pancasila.",
+          "tags": [
+            "pancasila"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Partai politik sangat penting dalam kehidupan suatu Negara yang demokratiskarena salah satu fungsi partai politik adalah",
+          "options": [],
+          "answer": "Menyampaikan dan memperjuangkan aspirasi rakyat kepada penguasa",
+          "explanation": "Kunci jawaban berdasarkan dokumen UTS/Tugas/Kuis Pancasila.",
+          "tags": [
+            "pancasila"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Globalisasi selalu dipropagandakan kepada negara-negara berkembang melaluiisu-isu berikut, kecuali",
+          "options": [],
+          "answer": "Etatisme",
+          "explanation": "Kunci jawaban berdasarkan dokumen UTS/Tugas/Kuis Pancasila.",
+          "tags": [
+            "pancasila"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Lembaga tinggi negara yang dihapuskan sebagai konsekuensi amandemenUUD 1945 adalah",
+          "options": [],
+          "answer": "DPA",
+          "explanation": "Kunci jawaban berdasarkan dokumen UTS/Tugas/Kuis Pancasila.",
+          "tags": [
+            "pancasila"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Hubungan manusia dengan Tuhan Yang Maha Kuasa sebagai penjelmaan darinilai-nilai Ketuhanan Yang Maha Esa disebut hubungan",
+          "options": [],
+          "answer": "Vertikal",
+          "explanation": "Kunci jawaban berdasarkan dokumen UTS/Tugas/Kuis Pancasila.",
+          "tags": [
+            "pancasila"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Konsep pengawasan menurut Demokrasi Indonesia dilakukan oleh seluruhwarga negara dan secara formal ketatanegaraan dilakukan oleh",
+          "options": [],
+          "answer": "DPR",
+          "explanation": "Kunci jawaban berdasarkan dokumen UTS/Tugas/Kuis Pancasila.",
+          "tags": [
+            "pancasila"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Contoh negara yang menganut sistempemerintahan presidensial adalah....",
+          "options": [],
+          "answer": "Indonesia",
+          "explanation": "Kunci jawaban berdasarkan dokumen UTS/Tugas/Kuis Pancasila.",
+          "tags": [
+            "pancasila"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Negara Indonesia pernah menerapkan bentuk negara serikat, yaitu pada....",
+          "options": [],
+          "answer": "pada masa berlakunya Konstitusi RIS",
+          "explanation": "Kunci jawaban berdasarkan dokumen UTS/Tugas/Kuis Pancasila.",
+          "tags": [
+            "pancasila"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Di dalam sistem kerajaan, raja berfungsi sebagai....",
+          "options": [],
+          "answer": "simbol (pemersatu) bangsa",
+          "explanation": "Kunci jawaban berdasarkan dokumen UTS/Tugas/Kuis Pancasila.",
+          "tags": [
+            "pancasila"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Dalam menentukan sikap terhadap pelaksanaan sistempemerintahan di Indonesia, kita hendaknya....",
+          "options": [],
+          "answer": "berpedoman kepada pengalaman berharga di masa lalu",
+          "explanation": "Kunci jawaban berdasarkan dokumen UTS/Tugas/Kuis Pancasila.",
+          "tags": [
+            "pancasila"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Sistempemerintahan yang berada di suatu negara digunakan untuk...",
+          "options": [],
+          "answer": "mencapai tujuan suatu negara",
+          "explanation": "Kunci jawaban berdasarkan dokumen UTS/Tugas/Kuis Pancasila.",
+          "tags": [
+            "pancasila"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Kita tidak dapat menutup pengaruh dari dunia luar, tetapi kita harus....",
+          "options": [],
+          "answer": "menerima kemajuan ilmu pengetahuan dan teknologi",
+          "explanation": "Kunci jawaban berdasarkan dokumen UTS/Tugas/Kuis Pancasila.",
+          "tags": [
+            "pancasila"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Kemajuan suatu bangsa/negara yang sangat penting adalah sistempemerintahan yang didukung oleh.....",
+          "options": [],
+          "answer": "kepribadian pemimpin yang cerdas, bersih, dan jujur",
+          "explanation": "Kunci jawaban berdasarkan dokumen UTS/Tugas/Kuis Pancasila.",
+          "tags": [
+            "pancasila"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Bentukpemerintahan yang dipegang oleh satu orang demi kepentingan pribadi adalah bentukpemerintahan...",
+          "options": [],
+          "answer": "tirani",
+          "explanation": "Kunci jawaban berdasarkan dokumen UTS/Tugas/Kuis Pancasila.",
+          "tags": [
+            "pancasila"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Dilihat dari siapa yang harus bertanggung jawab atas pelaksanaan tugas ekskutif, maka kabinet dapat dibedakan menjadi ....",
+          "options": [],
+          "answer": "kabinet presidensial dan kabinet parlementer",
+          "explanation": "Kunci jawaban berdasarkan dokumen UTS/Tugas/Kuis Pancasila.",
+          "tags": [
+            "pancasila"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Rumusan Pancasila sebagai dasar negara tercantum dalam pembukaan UUD 1945, sehingga UUD 1945 merupakan ....",
+          "options": [],
+          "answer": "pokok kaidah negara yang fundamental",
+          "explanation": "Kunci jawaban berdasarkan dokumen UTS/Tugas/Kuis Pancasila.",
+          "tags": [
+            "pancasila"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Dalam menetukan sikap terhadap pelaksanaan sistem pemerintahan di Indonesia, kita hendaknya ....",
+          "options": [],
+          "answer": "berpedoman kepada pengalama berharga di masa lalu",
+          "explanation": "Kunci jawaban berdasarkan dokumen UTS/Tugas/Kuis Pancasila.",
+          "tags": [
+            "pancasila"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Upaya pemberantasan korupsi jalur non penal adalah dengan cara?",
+          "options": [],
+          "answer": "Pencegahan agar tidak/belum melakukan korupsi",
+          "explanation": "Kunci jawaban berdasarkan dokumen UTS/Tugas/Kuis Pancasila.",
+          "tags": [
+            "pancasila"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Fungsi organisasi kemasyarakatan di Indonesia antara lain sebagai ……….",
+          "options": [],
+          "answer": "Sarana komunikasi antar anggota dan ormas",
+          "explanation": "Kunci jawaban berdasarkan dokumen UTS/Tugas/Kuis Pancasila.",
+          "tags": [
+            "pancasila"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Lembaga negara yang memiliki kewenangan untuk mengubah UUD 1945 adalah ....",
+          "options": [],
+          "answer": "MPR",
+          "explanation": "Kunci jawaban berdasarkan dokumen UTS/Tugas/Kuis Pancasila.",
+          "tags": [
+            "pancasila"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Pancasila tidak mengenal fasisme sebab fasisme bertitik tolak pada.....",
+          "options": [],
+          "answer": "Pemusatan kekuasaan pada beberapa orang",
+          "explanation": "Kunci jawaban berdasarkan dokumen UTS/Tugas/Kuis Pancasila.",
+          "tags": [
+            "pancasila"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Perwujudan Hak Asasi Manusia (HAM) dalam kehidupan berbangsa dapat dilihat dalam bentuk...",
+          "options": [],
+          "answer": "Menentukan sistem perekonomian",
+          "explanation": "Kunci jawaban berdasarkan dokumen UTS/Tugas/Kuis Pancasila.",
+          "tags": [
+            "pancasila"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Mana yang terkandung dalam nilai patriotisme dalam kehidupan bangsa…",
+          "options": [],
+          "answer": "Selalu menentang pada negara penjajah",
+          "explanation": "Kunci jawaban berdasarkan dokumen UTS/Tugas/Kuis Pancasila.",
+          "tags": [
+            "pancasila"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Pancasila sebagai pandangan hidup bangsa Indonesia berarti pancasila merupakan....",
+          "options": [],
+          "answer": "Pegangan dan pedoman hidup bangsa",
+          "explanation": "Kunci jawaban berdasarkan dokumen UTS/Tugas/Kuis Pancasila.",
+          "tags": [
+            "pancasila"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Berikut ini yang bukan termasuk prinsip-prinsip dasar demokrasi yaitu....",
+          "options": [],
+          "answer": "Pemerintahan berdasarkan kekuasaan",
+          "explanation": "Kunci jawaban berdasarkan dokumen UTS/Tugas/Kuis Pancasila.",
+          "tags": [
+            "pancasila"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Hak DPR untuk mengajukan Rancangan Undang-undang dinamakan hak .....",
+          "options": [],
+          "answer": "Amandemen",
+          "explanation": "Kunci jawaban berdasarkan dokumen UTS/Tugas/Kuis Pancasila.",
+          "tags": [
+            "pancasila"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Pemelihan kepala daerah tingkat kabupaten sesuai dengan UU Otonomi Daerah maka yang memilih adalah",
+          "options": [],
+          "answer": "Masyarakat di kabupaten tersebut",
+          "explanation": "Kunci jawaban berdasarkan dokumen UTS/Tugas/Kuis Pancasila.",
+          "tags": [
+            "pancasila"
+          ],
+          "difficulty": "medium"
+        }
+      ]
+    }
+  ]
+}

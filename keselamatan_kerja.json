@@ -1,0 +1,1960 @@
+{
+  "mata_kuliah": [
+    {
+      "nama": "Keselematan Kerja",
+      "deskripsi": "Mata kuliah Keselematan Kerja",
+      "questions": [
+        {
+          "question": "Menurut Lampiran II Peraturan Pemerintah (PP) Nomor 50 Tahun 2012, penilaian penerapan Sistem Manajemen Keselamatan dan Kesehatan Kerja (SMK3) didasarkan pada tiga tingkatan kriteria audit. Berapa jumlah total kriteria yang harus dipenuhi untuk mencapai Penilaian Tingkat Transisi?",
+          "options": [],
+          "answer": "122 kriteria",
+          "explanation": "Kunci jawaban berdasarkan dokumen Keselematan Kerja.",
+          "tags": [
+            "keselamatan-kerja",
+            "k3"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "... merupakan tingkat tertinggi dari masing masing divisi yang mengelola dan mengambil keputusan yang tepat untuk meningkatkan produktivitas divisinya, khususnya dalam hal penanganan K3.",
+          "options": [],
+          "answer": "Manager",
+          "explanation": "Kunci jawaban berdasarkan dokumen Keselematan Kerja.",
+          "tags": [
+            "keselamatan-kerja",
+            "k3"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Menurut Permenakertrans Nomor 15 Tahun 2008, terdapat empat fasilitas P3K di tempat kerja, antara lain sebagai berikut, kecuali ...",
+          "options": [],
+          "answer": "Petugas P3K",
+          "explanation": "Kunci jawaban berdasarkan dokumen Keselematan Kerja.",
+          "tags": [
+            "keselamatan-kerja",
+            "k3"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Yang dimaksud dengan Sistem Manajemen Keselamatan dan Kesehatan Kerja (SMK3) adalah bagian dari sistem manajemen perusahaan secara keseluruhan dalam rangka mengendalikan resiko yang berkaitan dengan kegiatan kerja guna terciptanya tempat kerja yang aman, efisiensi dan produktif. Definisi ini menurut ... .",
+          "options": [],
+          "answer": "PP No. 50 tahun 2012",
+          "explanation": "Kunci jawaban berdasarkan dokumen Keselematan Kerja.",
+          "tags": [
+            "keselamatan-kerja",
+            "k3"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Menurut Sadarmayanti (2001:31), Lingkungan kerja non fisik adalah ..., baik hubungan dengan atasan maupun hubungan sesama rekan kerja, ataupun hubungan dengan bawahan . Lingkungan non fisik ini juga merupakan kelompok lingkungan kerja yang tidak bisa diabaikan.",
+          "options": [],
+          "answer": "semua keadaan yang terjadi yang berkaitan dengan hubungan kerja",
+          "explanation": "Kunci jawaban berdasarkan dokumen Keselematan Kerja.",
+          "tags": [
+            "keselamatan-kerja",
+            "k3"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Pola Kepemimpinan mencerminkan model kepemimpinan yang diterapkan dalam mengelola karyawan. Ada sekelompok pemimpin menerapkan praktek kepemimpinan yang berorientasi pada penyelesaian tugas (task oriented). Pada golongan pemimpin ini, ... . Pola ini menekankan, apapun yang dilakukan karyawan dan bagaimanapun kondisi yang terjadi pada karyawan tidak menjadi masalah.",
+          "options": [],
+          "answer": "aspek-aspek individual karyawan kurang mendapat perhatian",
+          "explanation": "Kunci jawaban berdasarkan dokumen Keselematan Kerja.",
+          "tags": [
+            "keselamatan-kerja",
+            "k3"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "... adalah dokumen level 4, contoh laporan/ formulir SMK3/ OHSAS 18001 (sekarang digantikan ISO 45001), yang harus dijalankan pada saat melakukan kegiatan K3",
+          "options": [],
+          "answer": "Form / Record",
+          "explanation": "Kunci jawaban berdasarkan dokumen Keselematan Kerja.",
+          "tags": [
+            "keselamatan-kerja",
+            "k3"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Pencatatan merupakan sarana bagi perusahaan untuk menunjukkan kesesuian penerapan Sistem Manajemen K3 dan harus mencakup semua persyaratan dibawah, kecuali ...",
+          "options": [],
+          "answer": "Nomor dokumen",
+          "explanation": "Kunci jawaban berdasarkan dokumen Keselematan Kerja.",
+          "tags": [
+            "keselamatan-kerja",
+            "k3"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Oleh karena itu karyawan akan membangun hubungan sosial kemasyarakatan di luar tempat kerja, apabila hubungan sosial kemasyarakatan yang dibutuhkan tidak ada di tempat karyawan itu bekerja. Semakin tinggi ... seorang karyawan, maka semakin besar pula hubungan sosial kemasyarakatan di luar tempat kerja. Semakin tinggi kedudukan dan tingkat status sosial seorang karyawan, maka semakin besar pula kiprah karyawan tersebut dalam percaturan pergaulan di luar tempat kerja.",
+          "options": [],
+          "answer": "kedudukan dan tingkat status sosial",
+          "explanation": "Kunci jawaban berdasarkan dokumen Keselematan Kerja.",
+          "tags": [
+            "keselamatan-kerja",
+            "k3"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Menurut Peraturan Pemerintah (PP) Nomor 50 Tahun 2012, keterlibatan dan konsultasi dengan pekerja/buruh dan/atau serikat pekerja/serikat buruh merupakan unsur penting dalam beberapa tahapan penerapan SMK3. Dalam tahap peninjauan dan peningkatan kinerja SMK3 oleh manajemen, peran spesifik apa yang diatur dalam PP tersebut terkait masukan dari pekerja/buruh?",
+          "options": [],
+          "answer": "Masukan dari pekerja/buruh dan/atau serikat pekerja/serikat buruh wajib menjadi salah satu pertimbangan utama manajemen dalam peninjauan.",
+          "explanation": "Kunci jawaban berdasarkan dokumen Keselematan Kerja.",
+          "tags": [
+            "keselamatan-kerja",
+            "k3"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Berdasarkan ketentuan Bab V Peraturan Pemerintah (PP) Nomor 50 Tahun 2012 tentang Pengawasan dan Sanksi Administratif, pengawasan penerapan SMK3 dilakukan secara terintegrasi oleh pengawas ketenagakerjaan pusat dan provinsi. Jika suatu perusahaan terbukti tidak menerapkan SMK3 sesuai standar yang ditetapkan setelah melalui proses audit dan pembinaan, bentuk sanksi administratif pertama yang dapat diberikan oleh pejabat yang berwenang adalah?",
+          "options": [],
+          "answer": "Teguran tertulis.",
+          "explanation": "Kunci jawaban berdasarkan dokumen Keselematan Kerja.",
+          "tags": [
+            "keselamatan-kerja",
+            "k3"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Pencatatan merupakan sarana bagi perusahaan untuk menunjukkan kesesuian penerapan SMK3 dan harus mencakup semua persyaratan dibawah, kecuali ....",
+          "options": [],
+          "answer": "Judul dokumen",
+          "explanation": "Kunci jawaban berdasarkan dokumen Keselematan Kerja.",
+          "tags": [
+            "keselamatan-kerja",
+            "k3"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Dasar hukum dari penerapan sistem manajemen kesehatan dan keselamatan kerja adalah . . .",
+          "options": [],
+          "answer": "Peraturan Pemerintah Nomor 50 Tahun 2012",
+          "explanation": "Kunci jawaban berdasarkan dokumen Keselematan Kerja.",
+          "tags": [
+            "keselamatan-kerja",
+            "k3"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Pengukuran dan pemantauan kinerja K3, penilaian kesesuaian penerapan perundang-undangan dan persyaratakan K3, inverstigasi insiden, ketidaksesuaian, tindakan perbaikan dan tindakan pencegahan, pengerndalian catatan, rekaman dan laporan, serta audit internal, termasuk dalam tahap . . .",
+          "options": [],
+          "answer": "Pemeriksaan",
+          "explanation": "Kunci jawaban berdasarkan dokumen Keselematan Kerja.",
+          "tags": [
+            "keselamatan-kerja",
+            "k3"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Organisasi harus menetapkan dan memelihara informasinya dengan media yang sesuai, baik dalam bentuk kertas maupun elektronik, serta: 1. Menjelaskan elemen inti dari sistem manajemen dan interaksinya; 2. Menyediakan petunjuk pada dokumen yang terkait. Ke-dua point tersebut merupakan persyaratan dokumentasi terkait SMK3 menurut ...",
+          "options": [],
+          "answer": "OHSAS 18001:2007 (sekarang digantikan ISO 45001),",
+          "explanation": "Kunci jawaban berdasarkan dokumen Keselematan Kerja.",
+          "tags": [
+            "keselamatan-kerja",
+            "k3"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Struktur tugas menunjuk pada bagaimana pembagian .... itu dilaksanakan. Sehingga ada kejelasan tentang .... serta keberadaan mekanisme pelaksanaan tugas dalam hal siapa bertanggung jawab kepada siapa. Struktur tugas harus jelas, dan mekanisme harus dijalankan. Jika tidak, bukan tidak mungkin seorang karyawan tidak dapat bekerja, jika mereka tidak tahu harus mengerjakan apa.",
+          "options": [],
+          "answer": "tugas dan wewenang, siapa bertanggung jawab apa",
+          "explanation": "Kunci jawaban berdasarkan dokumen Keselematan Kerja.",
+          "tags": [
+            "keselamatan-kerja",
+            "k3"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Hubungan karyawan di tempat kerja menunjuk pada hal-hal yang berada di sekeliling karyawan dan melingkupi kerja karyawan di kantor atau pabrik. Kondisi hubungan karyawan lingkungan kerja lebih banyak diciptakan oleh ... , sehingga suasana kerja yang tercipta tergantung pada pola yang diciptakan pimpinan.",
+          "options": [],
+          "answer": "pimpinan.",
+          "explanation": "Kunci jawaban berdasarkan dokumen Keselematan Kerja.",
+          "tags": [
+            "keselamatan-kerja",
+            "k3"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Sedangkan untuk pengendalian rekaman menurut Permenaker 05/MEN/1996 and/atau PP No.50/2012, yaitu: Pencatatan merupakan sarana bagi perusahaan untuk menunjukkan kesesuaian penerapan SMK3 dan harus mencakup: semua point dibawah, kecuali ...",
+          "options": [],
+          "answer": "Penetapan, Pelaksanaan, Evaluasi, Pengendalian dan peningkatan",
+          "explanation": "Kunci jawaban berdasarkan dokumen Keselematan Kerja.",
+          "tags": [
+            "keselamatan-kerja",
+            "k3"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Proses mengintegrasikan prinsip-prinsip keselamatan dan kesehatan kerja ke dalam operasi perusahaan, atau bagian dari sistem manajemen perusahaan secara keseluruhan dalam rangka pengendalian risiko yang berkaitan dengan kegiatan kerja guna terciptanya tempat kerja yang aman, efisien dan produktif, disebut dengan . . .",
+          "options": [],
+          "answer": "Sistem Manajemen K3",
+          "explanation": "Kunci jawaban berdasarkan dokumen Keselematan Kerja.",
+          "tags": [
+            "keselamatan-kerja",
+            "k3"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "1.Meningkatkan efektifitas perlindungan dan kesehatan kerja yang terencana, terukur, terstruktur dan terintegrasi; 2. Mencegah dan mengurangi kecelakaan kerja dan penyakit akibat kerja dengan melibatkan unsure manajemen, pekerja/buruh dan/atau serikat pekerja/serikat buruh; serta 3. Menciptakan tempat kerja yang aman, nyaman dan efisiensi untuk mendorong produktifitas kerja. Ketiga point tersebut merupakan tujuan SMK3 menurut...",
+          "options": [],
+          "answer": "PP No. 50 tahun 2012",
+          "explanation": "Kunci jawaban berdasarkan dokumen Keselematan Kerja.",
+          "tags": [
+            "keselamatan-kerja",
+            "k3"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Hirarki Pengendalian Risiko. pengendalian risiko dilakukan dengan cara mengganti material, zat atau proses dengan yag tidak atau kurang berdampak. hirarki ini disebut sebagai ...",
+          "options": [],
+          "answer": "Subsitusi",
+          "explanation": "Kunci jawaban berdasarkan dokumen Keselematan Kerja.",
+          "tags": [
+            "keselamatan-kerja",
+            "k3"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Hirarki Pengendalian Risiko. pengendalian risiko dilakukan dengan cara menyesuaikan waktu dan kondisi dengan proses administrasi, misalnya dengan membuatkan standar procedure atau working instruction, works permit, pelatihan-pelatihan dan serta kebutuhan sertifikasi operator dan sertifikasi alat berat. hirarki ini disebut sebagai ...",
+          "options": [],
+          "answer": "Pengendalian Administrasi",
+          "explanation": "Kunci jawaban berdasarkan dokumen Keselematan Kerja.",
+          "tags": [
+            "keselamatan-kerja",
+            "k3"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "... adalah dokumen level 2 yang berisi petunjuk melakukan aktivitas / proses SMK3 / OHSAS 18001 (sekarang digantikan ISO 45001), yang terkait dengan K3 di Perusahaan",
+          "options": [],
+          "answer": "Prosedur K3",
+          "explanation": "Kunci jawaban berdasarkan dokumen Keselematan Kerja.",
+          "tags": [
+            "keselamatan-kerja",
+            "k3"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Desain pekerjaan menggambarkan ... suatu tugas yang dikerjakan seorang karyawan. Jika seorang karyawan merasa bahwa tugas itu terlampau sulit dan harus melibatkan banyak fihak, maka dipastikan bahwa seorang karyawan akan dapat menyelesaikannya. Sehingga manajemen harus dapat menjamin bahwa tugas yang diberikan, dapat diselesaikan.",
+          "options": [],
+          "answer": "kompleksitas dan tingkat kesulitan",
+          "explanation": "Kunci jawaban berdasarkan dokumen Keselematan Kerja.",
+          "tags": [
+            "keselamatan-kerja",
+            "k3"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Hirarki Pengendalian Risiko. Dalam hirarki ini, pengendalian risiko dilakukan dengan cara memodifikasi proses, metode atau material untuk mengurangi dampak K3. hirarki ini disebut sebagai ...",
+          "options": [],
+          "answer": "Rekayasa Engineering",
+          "explanation": "Kunci jawaban berdasarkan dokumen Keselematan Kerja.",
+          "tags": [
+            "keselamatan-kerja",
+            "k3"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Terdapat beberapa hal penting dari pengendalian dokumen, antara lain semua point dibawah, kecuali...",
+          "options": [],
+          "answer": "Tanda terima dokumen perlu dibuat sebagai bukti bahwa dokumen telah terkendali.",
+          "explanation": "Kunci jawaban berdasarkan dokumen Keselematan Kerja.",
+          "tags": [
+            "keselamatan-kerja",
+            "k3"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Pengendalian dokumentasi SMK3 menurut PP No. 50 tahun 2012, kecuali ...",
+          "options": [],
+          "answer": "Dokumen ditinjau ulang secara berkala, jika diperlukan dapat direvisi.",
+          "explanation": "Kunci jawaban berdasarkan dokumen Keselematan Kerja.",
+          "tags": [
+            "keselamatan-kerja",
+            "k3"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Dalam SMK3 berdasarkan Permenaker 05/1996 and/atau PP No.50/2012, persyaratan perusahaan terkait dengan pemenuhan dokumentasi yaitu pada kriteria: semua point dibawah, kecuali ...",
+          "options": [],
+          "answer": "Manual SMK3 sudah disosialisasikan ke semua personil dalam perusahaan.",
+          "explanation": "Kunci jawaban berdasarkan dokumen Keselematan Kerja.",
+          "tags": [
+            "keselamatan-kerja",
+            "k3"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Hirarki Pengendalian Risiko. pengendalian risiko dilakukan dengan cara menyingkirkan atau memisahkan risiko agar dampak yang mungkin terjadi dapat di minimalisir dengan metode-metoda kerja untuk perlindungan, penyimpanan di tempat, ruang atau waktu terpisah. hirarki ini disebut sebagai ...",
+          "options": [],
+          "answer": "Eliminasi",
+          "explanation": "Kunci jawaban berdasarkan dokumen Keselematan Kerja.",
+          "tags": [
+            "keselamatan-kerja",
+            "k3"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Pengendalian dokumentasi SMK3 menurut OHSAS 18001(sekarang digantikan ISO 45001), kecuali ...",
+          "options": [],
+          "answer": "Dokumen dapat diidentifikasi sesuai dengan urutan tugas & tanggung jawab diperusahaan.",
+          "explanation": "Kunci jawaban berdasarkan dokumen Keselematan Kerja.",
+          "tags": [
+            "keselamatan-kerja",
+            "k3"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Menurut Peraturan Pemerintah (PP) Nomor 50 Tahun 2012 tentang Penerapan SMK3, penetapan kebijakan K3 wajib dilaksanakan oleh pengusaha. Proses penyusunan kebijakan K3 tersebut harus dilakukan melalui dua mekanisme utama yang diatur dalam pedoman (Lampiran I). Apa sajakah kedua mekanisme yang dimaksud?",
+          "options": [],
+          "answer": "Tinjauan awal kondisi K3 dan proses konsultasi antara pengurus (manajemen) dan wakil pekerja/buruh.",
+          "explanation": "Kunci jawaban berdasarkan dokumen Keselematan Kerja.",
+          "tags": [
+            "keselamatan-kerja",
+            "k3"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Kebijakan nasional tentang SMK3 sebagaimana dimaksud dalam Pasal 3, sebagai pedoman perusahaan dalam ...",
+          "options": [],
+          "answer": "Menerapkan SMK3",
+          "explanation": "Kunci jawaban berdasarkan dokumen Keselematan Kerja.",
+          "tags": [
+            "keselamatan-kerja",
+            "k3"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Menurut Peraturan Pemerintah (PP) Nomor 50 Tahun 2012, Panitia Pembina Keselamatan dan Kesehatan Kerja (P2K3) memiliki peran konsultatif dan koordinatif. Dalam penyusunan Rencana K3 di perusahaan, PP tersebut secara spesifik mengatur bahwa P2K3 wajib dilibatkan dalam proses konsultasi untuk menetapkan salah satu komponen kunci perencanaan. Komponen kunci manakah yang dimaksud?",
+          "options": [],
+          "answer": "Penetapan tujuan dan sasaran K3 yang terukur.",
+          "explanation": "Kunci jawaban berdasarkan dokumen Keselematan Kerja.",
+          "tags": [
+            "keselamatan-kerja",
+            "k3"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Menurut Peraturan Pemerintah (PP) Nomor 50 Tahun 2012 and peraturan pelaksana terkait, audit eksternal SMK3 wajib dilaksanakan oleh Lembaga Audit SMK3 yang ditunjuk oleh Menteri Ketenagakerjaan. Setelah Lembaga Audit menyelesaikan audit di sebuah perusahaan, kepada siapa hasil laporan audit dan rekomendasi tersebut wajib disampaikan, dan siapa yang berwenang menerbitkan sertifikat SMK3 berdasarkan hasil audit tersebut?",
+          "options": [],
+          "answer": "Laporan disampaikan kepada Menteri Ketenagakerjaan dan Direktur Jenderal Pembinaan Pengawasan Ketenagakerjaan; sertifikat diterbitkan oleh Menteri Ketenagakerjaan.",
+          "explanation": "Kunci jawaban berdasarkan dokumen Keselematan Kerja.",
+          "tags": [
+            "keselamatan-kerja",
+            "k3"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "... dokumen level 3 ini berisi mengenai petunjuk teknis SMK3 / OHSAS 18001 (sekarang digantikan ISO 45001), untuk melakukan pekerjaan terkait dengan SMK3.",
+          "options": [],
+          "answer": "Instruksi Kerja K3",
+          "explanation": "Kunci jawaban berdasarkan dokumen Keselematan Kerja.",
+          "tags": [
+            "keselamatan-kerja",
+            "k3"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "... adalah dokumen level satu dalam SMK3 yang berisi mengenai pokok pokok persyaratan SMK3 / OHSAS 18001 (sekarang digantikan ISO 45001), dan bagaimana Perusahaan dapat memenuhi persyaratan tersebut.",
+          "options": [],
+          "answer": "Manual SMK3",
+          "explanation": "Kunci jawaban berdasarkan dokumen Keselematan Kerja.",
+          "tags": [
+            "keselamatan-kerja",
+            "k3"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "1. Pendokumentasian merupakan unsur utama dari setiap sistem manajemen dan harus dibuat sesuai dengan kebutuhan pelanggan; 2. Pendokumentasian SMK3 mendukung kesadaran tenaga kerja dalam rangka mencapai tujuan dan evaluasi terhadap sistem dan kinerja K3. Ke-dua point tersebut merupakan persyaratan dokumentasi terkait SMK3 menurut...",
+          "options": [],
+          "answer": "PP No. 50 tahun 2012",
+          "explanation": "Kunci jawaban berdasarkan dokumen Keselematan Kerja.",
+          "tags": [
+            "keselamatan-kerja",
+            "k3"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Karyawan sebagai makhluk sosial akan selalu membutuhkan hubungan dengan karyawan lain, baik di tempat kerja maupun di luar lingkungan tempat kerja. Karyawan sebagai makhluk sosial membutuhkan persahabatan sesama karyawan atau dengan orang lain, dan mereka tidak akan bahagia bila ditinggalkan sendirian, untuk itu maka mereka akan melakukan hubungan dengan teman-teman sesama karyawan. Kebutuhan sosial secara teoritis adalah kebutuhan ... . Kelompok yang mempunyai tingkat keeratan yang tinggi cenderung menyebabkan para pekerja lebih puas berada dalam kelompok.",
+          "options": [],
+          "answer": "akan cinta, persahabatan, perasaan memiliki dan diterima oleh kelompok, keluarga dan organisasi",
+          "explanation": "Kunci jawaban berdasarkan dokumen Keselematan Kerja.",
+          "tags": [
+            "keselamatan-kerja",
+            "k3"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "... . sebagai mengarahkan, membagi, mengawasi dan memberi penilaian setiap pekerjaan yang dibebankan kepada tiap pelaksana K3.",
+          "options": [],
+          "answer": "Supervisor",
+          "explanation": "Kunci jawaban berdasarkan dokumen Keselematan Kerja.",
+          "tags": [
+            "keselamatan-kerja",
+            "k3"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "kriteria minimum dokumen, terdiri dari semua point dibawah, kecuali ...",
+          "options": [],
+          "answer": "Jenis dokumen, Tujuan dokumen, Legalitas dokumen, Masa kedaluarsa dokumen",
+          "explanation": "Kunci jawaban berdasarkan dokumen Keselematan Kerja.",
+          "tags": [
+            "keselamatan-kerja",
+            "k3"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Menurut Alex Nitisemito (2000:171-173) Perusahaan hendaknya dapat mencerminkan kondisi yang mendukung kerja sama antara tingkat atasan, bawahan maupun yang memiliki status jabatan yang sama di perusahaan. Kondisi yang hendaknya diciptakan adalah ...",
+          "options": [],
+          "answer": "suasana kekeluargaan, komunikasi yang baik, dan pengendalian diri.",
+          "explanation": "Kunci jawaban berdasarkan dokumen Keselematan Kerja.",
+          "tags": [
+            "keselamatan-kerja",
+            "k3"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "1. memberikan perlindungan maksimal terhadap pekerja; 2. meningkatkan kepercayaan pelanggan; 3. perusahaan mengikuti peraturan pemerintah; serta 4. mengaktifkan sistem manajemen secara efektif serta efisien. Ke- empat point tersebut merupakan ... penerapan SMK3 secara umum",
+          "options": [],
+          "answer": "manfaat",
+          "explanation": "Kunci jawaban berdasarkan dokumen Keselematan Kerja.",
+          "tags": [
+            "keselamatan-kerja",
+            "k3"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Pola kerjasama merupakan ... hubungan antar karyawan dalam perusahaan, yang memungkinkan seseorang dapat memperoleh dan memberikan respon terhadap suatu tugas. Pola kerjasama dalam organisasi merupakan implikasi dari pola kepemimpinan. Pola kepemimpinan tertentu dapat melahirkan sistem kerjasama flat atau berjenjang dalam perusahaan.",
+          "options": [],
+          "answer": "bentuk-bentuk",
+          "explanation": "Kunci jawaban berdasarkan dokumen Keselematan Kerja.",
+          "tags": [
+            "keselamatan-kerja",
+            "k3"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Rekaman merupakan satu-satunya bukti bahwa SMK3 telah dilaksanakan. Dari rekaman dapat ditentukan apakah pekerjaan sudah sesuai dengan persyaratan atau belum. Untuk pengendalian rekaman menurut OHSAS 18001, yaitu: semua point dibawah, kecuali ...",
+          "options": [],
+          "answer": "Rasio dan sumber bahaya, Identifikasi produk termasuk komposisinya.",
+          "explanation": "Kunci jawaban berdasarkan dokumen Keselematan Kerja.",
+          "tags": [
+            "keselamatan-kerja",
+            "k3"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Berdasarkan Peraturan Pemerintah (PP) Nomor 50 Tahun 2012, perusahaan yang wajib menerapkan Sistem Manajemen Keselamatan dan Kesehatan Kerja (SMK3) adalah perusahaan yang memenuhi salah satu syarat berikut, kecuali...?",
+          "options": [],
+          "answer": "Memiliki potensi bahaya rendah dan mempekerjakan kurang dari 100 orang.",
+          "explanation": "Kunci jawaban berdasarkan dokumen Keselematan Kerja.",
+          "tags": [
+            "keselamatan-kerja",
+            "k3"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Pemeriksaan secara sistematis dan independen terhadap pemenuhan kriteria yang telah ditetapkan untuk mengukur suatu hasil kegiatan yang telah direncanakan dan dilaksanakan dalam penerapan SMK3 di perusahaan, disebut dengan . . .",
+          "options": [],
+          "answer": "Audit SMK3",
+          "explanation": "Kunci jawaban berdasarkan dokumen Keselematan Kerja.",
+          "tags": [
+            "keselamatan-kerja",
+            "k3"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Berdasarkan PP No. 50 tahun 2012 Penerapan SMK3 bertujuan: untuk semua jabawan dibawah, kecuali ...",
+          "options": [],
+          "answer": "Mempekerjakan pekerja/buruh paling sedikit 100 (seratus) orang",
+          "explanation": "Kunci jawaban berdasarkan dokumen Keselematan Kerja.",
+          "tags": [
+            "keselamatan-kerja",
+            "k3"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "SMK3 sebagaimana dimaksud dalam Pasal 3 ayat (1) PP No. 50 tahun 2012 meliputi:",
+          "options": [],
+          "answer": "penetapan kebijakan K3; perencanaan K3; pelaksanaan rencana K3; pemantauan dan evaluasi kinerja K3; dan peninjauan dan peningkatan kinerja SMK3.",
+          "explanation": "Kunci jawaban berdasarkan dokumen Keselematan Kerja.",
+          "tags": [
+            "keselamatan-kerja",
+            "k3"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Rekaman-rekaman kegiatan dalam lingkup SMK3, antara lain: semua point dibawah, kecuali ...",
+          "options": [],
+          "answer": "Penetapan, Pelaksanaan, Evaluasi, Pengendalian dan peningkatan",
+          "explanation": "Kunci jawaban berdasarkan dokumen Keselematan Kerja.",
+          "tags": [
+            "keselamatan-kerja",
+            "k3"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Pada sistem manajemen kesehatan dan keselamatan kerja, terdapat empat tahapan utama, antara lain sebagai berikut, kecuali . . .",
+          "options": [],
+          "answer": "Audit",
+          "explanation": "Kunci jawaban berdasarkan dokumen Keselematan Kerja.",
+          "tags": [
+            "keselamatan-kerja",
+            "k3"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Upaya pencegahan Kecelakaan Kerja: Pembinaan dan Pengawasan urutannya adalah ......",
+          "options": [
+            {
+              "key": "A",
+              "text": "Pendidikan dan Konsultasi, Pelatihan dan Konseling, Pengembangan Sumber Daya"
+            },
+            {
+              "key": "B",
+              "text": "Pelatihan dan Konseling, Pendidikan dan Konsultasi, Pengembangan Sumber Daya"
+            },
+            {
+              "key": "C",
+              "text": "Pelatihan dan Pendidikan, Konseling dan Konsultasi, Pengembangan Sumber Daya"
+            },
+            {
+              "key": "D",
+              "text": "Pendidikan dan Konseling, Pelatihan dan Konsultasi, Pengembangan Sumber Daya"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Kunci jawaban berdasarkan dokumen Keselamatan Kerja.",
+          "tags": [
+            "keselamatan-kerja",
+            "k3"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Berdasarkan keputusan menteri kesehatan No. 261/MENKES/SK/II/1998 tentang: Persyaratan Kesehatan Lingkungan Kerja Perkantoran, Temperatur di ruang kerja adalah ....",
+          "options": [
+            {
+              "key": "A",
+              "text": "minimal 16 C dan maksimal 24 C"
+            },
+            {
+              "key": "B",
+              "text": "minimal 18 C dan maksimal 24 C"
+            },
+            {
+              "key": "C",
+              "text": "minimal 18 C dan maksimal 26 C"
+            },
+            {
+              "key": "D",
+              "text": "minimal 16 C dan maksimal 26 C"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Kunci jawaban berdasarkan dokumen Keselamatan Kerja.",
+          "tags": [
+            "keselamatan-kerja",
+            "k3"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Tanggap Darurat adalah .......... , dan langkah pertama yang dilakukan adalah ........",
+          "options": [
+            {
+              "key": "A",
+              "text": "Keadaan sulit tidak diduga, Matikan seluruh aktivitas/mesin"
+            },
+            {
+              "key": "B",
+              "text": "Keadaan sulit diduga, Segera menuju titik evakuasi"
+            },
+            {
+              "key": "C",
+              "text": "Keadaan tidak sulit tidak diduga, Tetap tenang dan cepat"
+            },
+            {
+              "key": "D",
+              "text": "Keadaan sulit tidak diduga, Informasikan petugas jika ada rekan tertinggal"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Kunci jawaban berdasarkan dokumen Keselamatan Kerja.",
+          "tags": [
+            "keselamatan-kerja",
+            "k3"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "inding gelas kaca untuk masuknya cahaya minimal 1/6 kali luas lantai.9.Terang cahaya minimal 1000 LuxDari semua point diatas (1 9), maka point-point yang betul adalah .......",
+          "options": [
+            {
+              "key": "A",
+              "text": "Point 1, 2, 4, 5, 6, 7, 8"
+            },
+            {
+              "key": "B",
+              "text": "Point 1, 2, 4, 5, 6, 7, 8, 9"
+            },
+            {
+              "key": "C",
+              "text": "Point 1, 3, 4, 5, 6, 7, 8, 9"
+            },
+            {
+              "key": "D",
+              "text": "Point 1, 2, 3, 4, 5, 6, 7, 8"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Kunci jawaban berdasarkan dokumen Keselamatan Kerja.",
+          "tags": [
+            "keselamatan-kerja",
+            "k3"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Hubungan antara Keselamatan dan Kesehatan Kerja (K3) dengan produktivitas kerja karyawan adalah positif, sangat nyata dan berkorelasi kuat. Semua faktor K3 memiliki hubungan yang ........., sangat nyata, dan ........ dengan ......... .",
+          "options": [
+            {
+              "key": "A",
+              "text": "positif, berkorelasi kuat, produktivitas kerja karyawan"
+            },
+            {
+              "key": "B",
+              "text": "berkorelasi kuat, positif, gaji karyawan"
+            },
+            {
+              "key": "C",
+              "text": "berkorelasi kuat, positif, K3 karyawan"
+            },
+            {
+              "key": "D",
+              "text": "positif, berkorelasi kuat, gaji karyawan"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Kunci jawaban berdasarkan dokumen Keselamatan Kerja.",
+          "tags": [
+            "keselamatan-kerja",
+            "k3"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Sejarah Kesehatan dan keselamatan kerja di Negara Indonesia (K3) di mulai setelah Belanda hadir ke Indonesia pada era ke-17, yaitu era .... .",
+          "options": [
+            {
+              "key": "A",
+              "text": "Revolunsi Industri 1"
+            },
+            {
+              "key": "B",
+              "text": "Revolunsi Industri 4"
+            },
+            {
+              "key": "C",
+              "text": "Revolunsi Industri 3"
+            },
+            {
+              "key": "D",
+              "text": "Revolunsi Industri 2"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Kunci jawaban berdasarkan dokumen Keselamatan Kerja.",
+          "tags": [
+            "keselamatan-kerja",
+            "k3"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Menurut Mardiana (2005) Lingkungan kerja adalah lingkungan dimana pegawai melakukan pekerjaannya sehari-hari . Lingkungan kerja yang ............ memberikan rasa aman dan memungkinkan para pegawai untuk dapat berkerja optimal.",
+          "options": [
+            {
+              "key": "A",
+              "text": "menyenangkan"
+            },
+            {
+              "key": "B",
+              "text": "kekeluargaan"
+            },
+            {
+              "key": "C",
+              "text": "kondusif"
+            },
+            {
+              "key": "D",
+              "text": "nyaman"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Kunci jawaban berdasarkan dokumen Keselamatan Kerja.",
+          "tags": [
+            "keselamatan-kerja",
+            "k3"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Penyebab Kecelakaan Kerja: Berdasarkan urutan dari kiri ke kanan adalah ......",
+          "options": [
+            {
+              "key": "A",
+              "text": "Kecelakaan kerja, Kerugian, Penyebab Dasar, Penyebab tidak langsung, Penyebab langsung"
+            },
+            {
+              "key": "B",
+              "text": "Penyebab Dasar, Penyebab tidak langsung, Penyebab langsung, Kecelakaan kerja, Kerugian"
+            },
+            {
+              "key": "C",
+              "text": "Penyebab Dasar, Penyebab langsung, Penyebab tidak langsung, Kecelakaan kerja, Kerugian"
+            },
+            {
+              "key": "D",
+              "text": "Penyebab tidak langsung, Penyebab langsung, Kecelakaan kerja, Penyebab Dasar, Kerugian"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Kunci jawaban berdasarkan dokumen Keselamatan Kerja.",
+          "tags": [
+            "keselamatan-kerja",
+            "k3"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Syarat-syarat Alat Pelindung Diri (APD), kecuali ...",
+          "options": [
+            {
+              "key": "A",
+              "text": "Mudah dipakai"
+            },
+            {
+              "key": "B",
+              "text": "Enak dipakai"
+            },
+            {
+              "key": "C",
+              "text": "Tidak mengganggu kerja"
+            },
+            {
+              "key": "D",
+              "text": "Memberikan perlindungan efektif"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Kunci jawaban berdasarkan dokumen Keselamatan Kerja.",
+          "tags": [
+            "keselamatan-kerja",
+            "k3"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Perkembangan pembangunan setelah Indonesia merdeka menimbulkan konsekuensi ....... yang mengakibatkan pula ....... di lingkungan kerja",
+          "options": [
+            {
+              "key": "A",
+              "text": "meningkatkan jenis pekerjaan, meningkatnya risiko kecelakaan"
+            },
+            {
+              "key": "B",
+              "text": "meningkatkan intensitas kerja, meningkatnya kebutuhan pekerja"
+            },
+            {
+              "key": "C",
+              "text": "meningkatkan intensitas kerja, meningkatnya risiko kecelakaan"
+            },
+            {
+              "key": "D",
+              "text": "meningkatkan risiko kecelakaan , meningkatnya kebutuhan pengetahuan K3"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Kunci jawaban berdasarkan dokumen Keselamatan Kerja.",
+          "tags": [
+            "keselamatan-kerja",
+            "k3"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Arti (Makna) 11 (sebelas) Gerigi Roda ...... dalam Undang-Undang No 1 Tahun 1970 tentang Keselamatan Kerja",
+          "options": [
+            {
+              "key": "A",
+              "text": "Sebelas aturan"
+            },
+            {
+              "key": "B",
+              "text": "Sebelas pedoman"
+            },
+            {
+              "key": "C",
+              "text": "Sebelas bab"
+            },
+            {
+              "key": "D",
+              "text": "Sebelas ayat"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Kunci jawaban berdasarkan dokumen Keselamatan Kerja.",
+          "tags": [
+            "keselamatan-kerja",
+            "k3"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Program perusahaan untuk mencegah kecelakaan yaitu .... untuk merencanakan SMK3 serta melakukan identifikasi ....",
+          "options": [
+            {
+              "key": "A",
+              "text": "pembinaan, kebersihan"
+            },
+            {
+              "key": "B",
+              "text": "pembuatan slogan anti bahaya, kebersihan"
+            },
+            {
+              "key": "C",
+              "text": "pembacaan undang-undang, bahaya"
+            },
+            {
+              "key": "D",
+              "text": "merekrut ahli K3, bahaya"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Kunci jawaban berdasarkan dokumen Keselamatan Kerja.",
+          "tags": [
+            "keselamatan-kerja",
+            "k3"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Dalam Lingkungan kerja, struktur tugas bagi setiap karyawan harus jelas, beserta ........ , termasuk dalam pekerjaan kelompok berikut .........",
+          "options": [
+            {
+              "key": "A",
+              "text": "mekanisme dan hirarki pelaksanaan tugas dipatuhi , penjadwalan waktunya."
+            },
+            {
+              "key": "B",
+              "text": "SOP-nya , penjadwalan waktunya."
+            },
+            {
+              "key": "C",
+              "text": "mekanisme dan hirarki pelaksanaan tugas dipatuhi , penempatannya"
+            },
+            {
+              "key": "D",
+              "text": "tanggung jawab-nya , penjadwalan waktunya."
+            }
+          ],
+          "answer": "A",
+          "explanation": "Kunci jawaban berdasarkan dokumen Keselamatan Kerja.",
+          "tags": [
+            "keselamatan-kerja",
+            "k3"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Faktor kecelakaan yaitu tidak mematuhi ........ tentang......, seperti tidak memakai baju kerja atau APD lainnya.",
+          "options": [
+            {
+              "key": "A",
+              "text": "Undang-undang, kesehatan"
+            },
+            {
+              "key": "B",
+              "text": "Peraturan, kecelakaan"
+            },
+            {
+              "key": "C",
+              "text": "Sopan santun, kekeluargaan"
+            },
+            {
+              "key": "D",
+              "text": "Peraturan, keselamatan kerja"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Kunci jawaban berdasarkan dokumen Keselamatan Kerja.",
+          "tags": [
+            "keselamatan-kerja",
+            "k3"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Pemerintahan Susilo Bambang Yudhoyono (2004-2014) : Kebijakan pada saat itu adalah ....",
+          "options": [
+            {
+              "key": "A",
+              "text": "Menempatkan stabilitas nasional sebagai tujuan"
+            },
+            {
+              "key": "B",
+              "text": "Masalah hak asasi manusia"
+            },
+            {
+              "key": "C",
+              "text": "Melindungi kaum pekerja/buruh dan memperbaiki iklim demokrasi"
+            },
+            {
+              "key": "D",
+              "text": "Memperbaiki iklim investasi dan meningkatkan pertumbuhan ekonomi"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Kunci jawaban berdasarkan dokumen Keselamatan Kerja.",
+          "tags": [
+            "keselamatan-kerja",
+            "k3"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Lingkungan kerja dapat mempengaruhi ........ pegawai. Jika pegawai menyenangi lingkungan kerja dimana dia bekerja, maka pegawai tersebut akan betah di tempat kerjanya.",
+          "options": [
+            {
+              "key": "A",
+              "text": "sifat"
+            },
+            {
+              "key": "B",
+              "text": "emosi"
+            },
+            {
+              "key": "C",
+              "text": "perilaku"
+            },
+            {
+              "key": "D",
+              "text": "kondisi"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Kunci jawaban berdasarkan dokumen Keselamatan Kerja.",
+          "tags": [
+            "keselamatan-kerja",
+            "k3"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "APD adalah seperangkat alat yang digunakan oleh tenaga kerja untuk melindungi...",
+          "options": [
+            {
+              "key": "A",
+              "text": "sebagian tubuh"
+            },
+            {
+              "key": "B",
+              "text": "seluruh / sebagian tubuh"
+            },
+            {
+              "key": "C",
+              "text": "kemungkinan potensi bahaya"
+            },
+            {
+              "key": "D",
+              "text": "seluruh tubuh"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Kunci jawaban berdasarkan dokumen Keselamatan Kerja.",
+          "tags": [
+            "keselamatan-kerja",
+            "k3"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Berdasarkan keputusan menteri kesehatan No. 261/MENKES/SK/II/1998 tentang: Persyaratan Kesehatan Lingkungan Kerja Perkantoran, Sirkulasi Udara di ruang kerja adalah ....",
+          "options": [
+            {
+              "key": "A",
+              "text": "0,283 m3/menit/orang dengan laju ventilasi : 0,15 0,35 m/detik."
+            },
+            {
+              "key": "B",
+              "text": "0,283 m3/menit/orang dengan laju ventilasi : 0,15 0,25 m/detik."
+            },
+            {
+              "key": "C",
+              "text": "0,283 m3/menit/orang dengan laju ventilasi : 0,10 0,25 m/detik."
+            },
+            {
+              "key": "D",
+              "text": "0,283 m3/menit/orang dengan laju ventilasi : 0,10 0,35 m/detik."
+            }
+          ],
+          "answer": "B",
+          "explanation": "Kunci jawaban berdasarkan dokumen Keselamatan Kerja.",
+          "tags": [
+            "keselamatan-kerja",
+            "k3"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Berdasarkan keputusan menteri kesehatan No. 261/MENKES/SK/II/1998 tentang: Persyaratan Kesehatan Lingkungan Kerja Perkantoran, Nilai ambang batas getaran yang ditimbulkan oleh alat mekanis, yang sebagian dari getaran ini sampai to tubuh karyawan adalah ....",
+          "options": [
+            {
+              "key": "A",
+              "text": "3 m/det2 atau 0,30 Grav."
+            },
+            {
+              "key": "B",
+              "text": "4 m/det2 atau 0,50 Grav."
+            },
+            {
+              "key": "C",
+              "text": "4 m/det2 atau 0,40 Grav."
+            },
+            {
+              "key": "D",
+              "text": "5 m/det2 atau 0,40 Grav."
+            }
+          ],
+          "answer": "C",
+          "explanation": "Kunci jawaban berdasarkan dokumen Keselamatan Kerja.",
+          "tags": [
+            "keselamatan-kerja",
+            "k3"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Usaha pencegahan kecelakaan agar karyawan produktif adalah sebagai berikut, kecuali ....",
+          "options": [
+            {
+              "key": "A",
+              "text": "Pemeriksaan kesehatan awal"
+            },
+            {
+              "key": "B",
+              "text": "Pendidikan K3"
+            },
+            {
+              "key": "C",
+              "text": "Penutupan ventilasi"
+            },
+            {
+              "key": "D",
+              "text": "Pemeriksaan kesehatan berkala"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Kunci jawaban berdasarkan dokumen Keselamatan Kerja.",
+          "tags": [
+            "keselamatan-kerja",
+            "k3"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "APD adalah kelengkapan wajib yang digunakan saat bekerja sesuai dengan ........... dan ...........",
+          "options": [
+            {
+              "key": "A",
+              "text": "Bahaya, Insiden Kerja"
+            },
+            {
+              "key": "B",
+              "text": "Syarat, Bahaya K3"
+            },
+            {
+              "key": "C",
+              "text": "Bahaya, Resiko Kerja"
+            },
+            {
+              "key": "D",
+              "text": "Syarat, Resiko Kerja"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Kunci jawaban berdasarkan dokumen Keselamatan Kerja.",
+          "tags": [
+            "keselamatan-kerja",
+            "k3"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Undang-undang No.1 tahun 1970 tentang keselamatan kerja yang ruang lingkupnya meliputi segala lingkungan kerja, ...... , yang berada di dalam wilayah kekuasaan hukum Republik Indonesia.",
+          "options": [
+            {
+              "key": "A",
+              "text": "di darat, dilaut, di udara dan di angkasa"
+            },
+            {
+              "key": "B",
+              "text": "di darat, didalam tanah, permukaan air, di dalam air maupun udara"
+            },
+            {
+              "key": "C",
+              "text": "di darat, didalam tanah, permukaan air, di dalam laut maupun udara"
+            },
+            {
+              "key": "D",
+              "text": "di darat, dilaut dan di udara"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Kunci jawaban berdasarkan dokumen Keselamatan Kerja.",
+          "tags": [
+            "keselamatan-kerja",
+            "k3"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Pola kepemimpinan yang berorientasi pada ........... memusatkan perhatian pada kegiatan dan masalah ......... yang dihadapi, dan dipandang lebih .........",
+          "options": [
+            {
+              "key": "A",
+              "text": "manusia , sosial , populis"
+            },
+            {
+              "key": "B",
+              "text": "manusia , kemanusiaan , disukai"
+            },
+            {
+              "key": "C",
+              "text": "tugas , kemanusiaan , populis"
+            },
+            {
+              "key": "D",
+              "text": "manusia , kemanusiaan , populis"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Kunci jawaban berdasarkan dokumen Keselamatan Kerja.",
+          "tags": [
+            "keselamatan-kerja",
+            "k3"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Penyebab dasar kecelakaan kerja seringkali adalah .......... , sedangkan pada penyebab langsung salah satu faktornya adalah .........",
+          "options": [
+            {
+              "key": "A",
+              "text": "Kurangnya aturan dan prosedur , kurangnya sarana"
+            },
+            {
+              "key": "B",
+              "text": "Tindakan tidak aman , kontak dengan bahaya"
+            },
+            {
+              "key": "C",
+              "text": "Kurangnya aturan dan prosedur , Tindakan tidak aman"
+            },
+            {
+              "key": "D",
+              "text": "Tindakan tidak aman , kondisi tidak aman"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Kunci jawaban berdasarkan dokumen Keselamatan Kerja.",
+          "tags": [
+            "keselamatan-kerja",
+            "k3"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Dalam Lingkungan kerja, struktur tugas menunjuk pada pembagian wewenang. Sehingga ada kejelasan tentang ....... serta mekanisme pelaksanaan tugas dalam hal .......",
+          "options": [
+            {
+              "key": "A",
+              "text": "pembagian tugas , tanggung jawab"
+            },
+            {
+              "key": "B",
+              "text": "tanggung jawab , pembagian tugas"
+            },
+            {
+              "key": "C",
+              "text": "siapa bertanggung jawab apa , siapa bertanggung jawab kepada siapa"
+            },
+            {
+              "key": "D",
+              "text": "pekerjaan , tanggung jawab"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Kunci jawaban berdasarkan dokumen Keselamatan Kerja.",
+          "tags": [
+            "keselamatan-kerja",
+            "k3"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Sebutkan faktor-faktor bahaya yang terdapat di identifikasi bahaya!",
+          "options": [
+            {
+              "key": "A",
+              "text": "Kondisi, cuaca, tempat"
+            },
+            {
+              "key": "B",
+              "text": "Alat, bahan, manusia"
+            },
+            {
+              "key": "C",
+              "text": "Kimia, bahan, fisik/mekanik"
+            },
+            {
+              "key": "D",
+              "text": "Biologi, kimia, fisik/mekanik/, psikis/sosial"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Kunci jawaban berdasarkan dokumen Keselamatan Kerja.",
+          "tags": [
+            "keselamatan-kerja",
+            "k3"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Untuk menjamin tugas selesai, biasanya tugas disertai .......... , disamping kesempatan untuk ......... serta dilakukan pemantauan.",
+          "options": [
+            {
+              "key": "A",
+              "text": "petunjuk teknis atau manual pelaksanaan , berkonsultasi"
+            },
+            {
+              "key": "B",
+              "text": "petunjuk teknis atau manual pelaksanaan , belajar"
+            },
+            {
+              "key": "C",
+              "text": "surat tugas , berkonsultasi"
+            },
+            {
+              "key": "D",
+              "text": "petunjuk teknis atau manual pelaksanaan , berinovasi"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Kunci jawaban berdasarkan dokumen Keselamatan Kerja.",
+          "tags": [
+            "keselamatan-kerja",
+            "k3"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Berdasarkan kejadiannya penyebab dasar dari kecelakaan kerja adalah ......",
+          "options": [
+            {
+              "key": "A",
+              "text": "Kepatuhan, Prosedur/Aturan, Sarana, Kepedulian"
+            },
+            {
+              "key": "B",
+              "text": "Kesadaran, Kepatuhan, Prosedur/Aturan, Kualitas bahan"
+            },
+            {
+              "key": "C",
+              "text": "Sarana, Kesadaran, Kepatuhan, Kepemimpinan"
+            },
+            {
+              "key": "D",
+              "text": "Prosedur/Aturan, Sarana, Kesadaran, Kepatuhan"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Kunci jawaban berdasarkan dokumen Keselamatan Kerja.",
+          "tags": [
+            "keselamatan-kerja",
+            "k3"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Upaya pencegahan Kecelakaan Kerja: Sistem Manajemen adalah ......",
+          "options": [
+            {
+              "key": "A",
+              "text": "Prosedur, Penyediaan Sarana dan Prasarana, Penghargaan dan Sanksi"
+            },
+            {
+              "key": "B",
+              "text": "Prosedur dan Aturan, Penyediaan Sarana dan Prasarana, Penghargaan dan Sanksi"
+            },
+            {
+              "key": "C",
+              "text": "Prosedur dan Aturan, Penyediaan Sarana dan Prasarana, Sanksi"
+            },
+            {
+              "key": "D",
+              "text": "Prosedur dan Aturan, Penyediaan Sarana dan Prasarana, Penghargaan"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Kunci jawaban berdasarkan dokumen Keselamatan Kerja.",
+          "tags": [
+            "keselamatan-kerja",
+            "k3"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Untuk sarung tangan pekerjaan ringan maka digunakan material...",
+          "options": [
+            {
+              "key": "A",
+              "text": "kulit diperkuat metal"
+            },
+            {
+              "key": "B",
+              "text": "hand leathers"
+            },
+            {
+              "key": "C",
+              "text": "katun / kanvas."
+            },
+            {
+              "key": "D",
+              "text": "karet"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Kunci jawaban berdasarkan dokumen Keselamatan Kerja.",
+          "tags": [
+            "keselamatan-kerja",
+            "k3"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "...adalah metode untuk mengorganisir tempat kerja menjadi lebih baik secara berkelanjutan serta meningkatkan...",
+          "options": [
+            {
+              "key": "A",
+              "text": "Budaya 5R, efisiensi dan kualitas"
+            },
+            {
+              "key": "B",
+              "text": "Budaya K3, keamanan dan kerapian"
+            },
+            {
+              "key": "C",
+              "text": "Budaya K3, efisiensi dan kualitas"
+            },
+            {
+              "key": "D",
+              "text": "Budaya 5R, keamanan dan kerapian"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Kunci jawaban berdasarkan dokumen Keselamatan Kerja.",
+          "tags": [
+            "keselamatan-kerja",
+            "k3"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Untuk sarung tangan pekerjaan memotong maka digunakan material....",
+          "options": [
+            {
+              "key": "A",
+              "text": "arm protector"
+            },
+            {
+              "key": "B",
+              "text": "katun / kanvas"
+            },
+            {
+              "key": "C",
+              "text": "kulit diperkuat metal/plastik"
+            },
+            {
+              "key": "D",
+              "text": "karet"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Kunci jawaban berdasarkan dokumen Keselamatan Kerja.",
+          "tags": [
+            "keselamatan-kerja",
+            "k3"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Gangguan pernapasan terletak pada organ berikut, kecuali ...",
+          "options": [
+            {
+              "key": "A",
+              "text": "Rongga Hidung"
+            },
+            {
+              "key": "B",
+              "text": "Paru-paru"
+            },
+            {
+              "key": "C",
+              "text": "Lambung"
+            },
+            {
+              "key": "D",
+              "text": "Kerongkongan"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Kunci jawaban berdasarkan dokumen Keselamatan Kerja.",
+          "tags": [
+            "keselamatan-kerja",
+            "k3"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Jika struktur tugas tidak jelas, bukan tidak mungkin seorang karyawan ......... , jika mereka ...........",
+          "options": [
+            {
+              "key": "A",
+              "text": "tidak bertanggung jawab , tidak tahu harus mengerjakan apa"
+            },
+            {
+              "key": "B",
+              "text": "tidak masuk kerja , tidak di beri sangsi"
+            },
+            {
+              "key": "C",
+              "text": "tidak dapat bekerja , tidak tahu harus mengerjakan apa."
+            },
+            {
+              "key": "D",
+              "text": "tidak bekerja , tidak bisa bekerja"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Kunci jawaban berdasarkan dokumen Keselamatan Kerja.",
+          "tags": [
+            "keselamatan-kerja",
+            "k3"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Presentase penyebab kecelakaan kerja karena ulah manusia sebanyak .... Dan karena lingkungan sebanyak ....",
+          "options": [
+            {
+              "key": "A",
+              "text": "30% , 70%"
+            },
+            {
+              "key": "B",
+              "text": "80% , 20%"
+            },
+            {
+              "key": "C",
+              "text": "70% , 30%"
+            },
+            {
+              "key": "D",
+              "text": "20% , 80%"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Kunci jawaban berdasarkan dokumen Keselamatan Kerja.",
+          "tags": [
+            "keselamatan-kerja",
+            "k3"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Insiden yang menyebabkan dan yang tidak menyebabkan cedera/PAK/kefatalan adalah pengertian berurutan dari .... dan ....",
+          "options": [
+            {
+              "key": "A",
+              "text": "Resiko Kerja , Kecelakaan Kerja"
+            },
+            {
+              "key": "B",
+              "text": "Nearmiss , Resiko Kerja"
+            },
+            {
+              "key": "C",
+              "text": "Bahaya K3 , Resiko K3"
+            },
+            {
+              "key": "D",
+              "text": "Kecelakaan Kerja , Nearmiss"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Kunci jawaban berdasarkan dokumen Keselamatan Kerja.",
+          "tags": [
+            "keselamatan-kerja",
+            "k3"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Keselamatan dan kesehatan kerja (K3) tidak dapat dipisahkan dengan ....",
+          "options": [
+            {
+              "key": "A",
+              "text": "sarana kerja"
+            },
+            {
+              "key": "B",
+              "text": "proses produksi baik jasa maupun industri"
+            },
+            {
+              "key": "C",
+              "text": "buruh atau pekerja"
+            },
+            {
+              "key": "D",
+              "text": "lingkungan kerja"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Kunci jawaban berdasarkan dokumen Keselamatan Kerja.",
+          "tags": [
+            "keselamatan-kerja",
+            "k3"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Sarung tangan untuk perlindungan dari panas/suhu ekstrim menggunakan material ....",
+          "options": [
+            {
+              "key": "A",
+              "text": "kulit diperkuat metal"
+            },
+            {
+              "key": "B",
+              "text": "karet"
+            },
+            {
+              "key": "C",
+              "text": "katun / kanvas"
+            },
+            {
+              "key": "D",
+              "text": "hand leathers and arm protector"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Kunci jawaban berdasarkan dokumen Keselamatan Kerja.",
+          "tags": [
+            "keselamatan-kerja",
+            "k3"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Pola Kepemimpinan yang berorientasi pada ............. cenderung membuat aspek-aspek individual karyawan kurang mendapat perhatian.",
+          "options": [
+            {
+              "key": "A",
+              "text": "senioritas"
+            },
+            {
+              "key": "B",
+              "text": "kemampuan ketrampilan"
+            },
+            {
+              "key": "C",
+              "text": "tingkat pendidikan"
+            },
+            {
+              "key": "D",
+              "text": "penyelesaian tugas"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Kunci jawaban berdasarkan dokumen Keselamatan Kerja.",
+          "tags": [
+            "keselamatan-kerja",
+            "k3"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Semua sumber atau aktivitas yang berpotensi menimbulkan cedera/PAK disebut dengan ....",
+          "options": [
+            {
+              "key": "A",
+              "text": "Keamanan"
+            },
+            {
+              "key": "B",
+              "text": "Kesehatan"
+            },
+            {
+              "key": "C",
+              "text": "Bahaya K3"
+            },
+            {
+              "key": "D",
+              "text": "Alat pelindung diri"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Kunci jawaban berdasarkan dokumen Keselamatan Kerja.",
+          "tags": [
+            "keselamatan-kerja",
+            "k3"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Kesehatan .... terwujud apabila seseorang tidak merasa dan mengeluh sakit secara objektif",
+          "options": [
+            {
+              "key": "A",
+              "text": "Mental"
+            },
+            {
+              "key": "B",
+              "text": "Spiritual"
+            },
+            {
+              "key": "C",
+              "text": "Sosial"
+            },
+            {
+              "key": "D",
+              "text": "Fisik"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Kunci jawaban berdasarkan dokumen Keselamatan Kerja.",
+          "tags": [
+            "keselamatan-kerja",
+            "k3"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Dalam Lingkungan kerja, desain pekerjaan menggambarkan ......... dan ....... suatu tugas yang dikerjakan seorang karyawan",
+          "options": [
+            {
+              "key": "A",
+              "text": "kompleksitas , tingkat kesulitan"
+            },
+            {
+              "key": "B",
+              "text": "kompleksitas , beban"
+            },
+            {
+              "key": "C",
+              "text": "pembagian tugas , beban"
+            },
+            {
+              "key": "D",
+              "text": "pembagian tugas , tingkat kesulitan"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Kunci jawaban berdasarkan dokumen Keselamatan Kerja.",
+          "tags": [
+            "keselamatan-kerja",
+            "k3"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Pengertiannya adalah ...... yang berkaitan dengan pekerjaan dimana cedera, penyakit akibat kerja ataupun ..... dapat terjadi (termasuk insiden ialah keadaan darurat)",
+          "options": [
+            {
+              "key": "A",
+              "text": "Tingkah laku, kefatalan"
+            },
+            {
+              "key": "B",
+              "text": "Kejadian, kegagalan"
+            },
+            {
+              "key": "C",
+              "text": "Tingkah laku, kegagalan"
+            },
+            {
+              "key": "D",
+              "text": "Kejadian, kefatalan"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Kunci jawaban berdasarkan dokumen Keselamatan Kerja.",
+          "tags": [
+            "keselamatan-kerja",
+            "k3"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Keselamatan dan kesehatan kerja ....... sebagai suatu pemikiran dan upaya untuk menjamin keutuhan dan kesempurnaan baik jasmani maupun rohani tenaga kerja pada khususnya dan manusia pada umumnya, hasil karya dan budayanya menuju....",
+          "options": [
+            {
+              "key": "A",
+              "text": "di definisikan, masyarakat makmur dan sejahtera"
+            },
+            {
+              "key": "B",
+              "text": "di filosofikan, masyarakat makmur dan sejahtera"
+            },
+            {
+              "key": "C",
+              "text": "di definisikan, masyarakat madani"
+            },
+            {
+              "key": "D",
+              "text": "di maksudkan, masyarakat makmur dan sejahtera"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Kunci jawaban berdasarkan dokumen Keselamatan Kerja.",
+          "tags": [
+            "keselamatan-kerja",
+            "k3"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Menurut Nitisemito (2001) Lingkungan kerja adalah ...... disekitar para pekerja yang dapat mempengaruhi dirinya dalam menjalankan tugas tugas yang diembankan.",
+          "options": [
+            {
+              "key": "A",
+              "text": "segala sesuatu yang ada"
+            },
+            {
+              "key": "B",
+              "text": "sarana"
+            },
+            {
+              "key": "C",
+              "text": "tempat"
+            },
+            {
+              "key": "D",
+              "text": "desain"
+            }
+          ],
+          "answer": "A",
+          "explanation": "Kunci jawaban berdasarkan dokumen Keselamatan Kerja.",
+          "tags": [
+            "keselamatan-kerja",
+            "k3"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Ruang lingkup obyek pengawasan keselamatan kerja menurut undang-undang adalah ....",
+          "options": [
+            {
+              "key": "A",
+              "text": "Perusahaan swasta"
+            },
+            {
+              "key": "B",
+              "text": "Perusahaan negara"
+            },
+            {
+              "key": "C",
+              "text": "Tempat usaha"
+            },
+            {
+              "key": "D",
+              "text": "Tempat kerja"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Kunci jawaban berdasarkan dokumen Keselamatan Kerja.",
+          "tags": [
+            "keselamatan-kerja",
+            "k3"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Kondisi lingkungan kerja lebih banyak tergantung dan diciptakan oleh ..........., sehingga ............ yang tercipta tergantung pada pola yang diciptakan ............",
+          "options": [
+            {
+              "key": "A",
+              "text": "pimpinan , SOP , sistem"
+            },
+            {
+              "key": "B",
+              "text": "sistem , suasana kerja , pimpinan"
+            },
+            {
+              "key": "C",
+              "text": "sistem , SOP , pimpinan"
+            },
+            {
+              "key": "D",
+              "text": "pimpinan , suasana kerja , pimpinan"
+            }
+          ],
+          "answer": "D",
+          "explanation": "Kunci jawaban berdasarkan dokumen Keselamatan Kerja.",
+          "tags": [
+            "keselamatan-kerja",
+            "k3"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Berdasarkan Berdasarkan kejadiannya Penyebab tidak langsung dan Penyebab langsung dari kecelakaan kerja adalah ......",
+          "options": [
+            {
+              "key": "A",
+              "text": "Penyebab tidak langsung Faktor Pekerjaan, Penyebab tidak langsung Faktor Keberuntungan, Penyebab langsung Tindakan Tidak Aman, Penyebab langsung Kondisi Tidak Aman"
+            },
+            {
+              "key": "B",
+              "text": "Penyebab tidak langsung Faktor kelelahan, Penyebab tidak langsung Faktor Pribadi, Penyebab langsung Tindakan Aman, Penyebab langsung Kondisi Tidak Aman"
+            },
+            {
+              "key": "C",
+              "text": "Penyebab tidak langsung Faktor Pekerjaan, Penyebab tidak langsung Faktor Pribadi, Penyebab langsung Tindakan Tidak Aman, Penyebab langsung Kondisi Tidak Aman"
+            },
+            {
+              "key": "D",
+              "text": "Penyebab tidak langsung Faktor kelelahan, Penyebab tidak langsung Faktor Pribadi, Penyebab langsung Tindakan Tidak Aman, Penyebab langsung Kondisi Tidak Aman"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Kunci jawaban berdasarkan dokumen Keselamatan Kerja.",
+          "tags": [
+            "keselamatan-kerja",
+            "k3"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "...adalah semua sumber yang menimbulkan cedera. Faktor menurut bidang.... yaitu kebisingan, tekanan dan konstruksi.",
+          "options": [
+            {
+              "key": "A",
+              "text": "kecelakaan, biomekanik"
+            },
+            {
+              "key": "B",
+              "text": "bahaya, mekanik"
+            },
+            {
+              "key": "C",
+              "text": "pencegahan, kimia"
+            },
+            {
+              "key": "D",
+              "text": "bahaya, biologi"
+            }
+          ],
+          "answer": "B",
+          "explanation": "Kunci jawaban berdasarkan dokumen Keselamatan Kerja.",
+          "tags": [
+            "keselamatan-kerja",
+            "k3"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "question": "Piramida Kecelakaan Kerja: Urutan piramida dari atas kebawah adalah ....",
+          "options": [
+            {
+              "key": "A",
+              "text": "1, 20, 60, 600"
+            },
+            {
+              "key": "B",
+              "text": "1, 10, 20, 300"
+            },
+            {
+              "key": "C",
+              "text": "1, 10, 30, 600"
+            },
+            {
+              "key": "D",
+              "text": "1, 30, 60, 300"
+            }
+          ],
+          "answer": "C",
+          "explanation": "Kunci jawaban berdasarkan dokumen Keselamatan Kerja.",
+          "tags": [
+            "keselamatan-kerja",
+            "k3"
+          ],
+          "difficulty": "medium"
+        }
+      ]
+    }
+  ]
+}
